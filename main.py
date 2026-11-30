@@ -9,7 +9,7 @@ chosen.
 import os
 import sys
 
-ENTRY_TEXT = "PLACEHOLDER_ENTRY_TEXT_TO_BE_PATCHED"
+ENTRY_TEXT = "Production is just staging with witnesses."
 MAX_CHARS = 140
 
 
